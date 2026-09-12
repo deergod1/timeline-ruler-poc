@@ -1,0 +1,19 @@
+Please perform a comprehensive code review of this timeline-ruler-poc project using the REVIEW_REQUEST.md file as your guide.
+
+The project has a playground with 4 timeline demos. I need you to:
+
+1. Investigate my local filesystem to find all route files and components
+2. Answer the core question: Do all 4 demos share the same underlying component, or are they separate implementations?
+3. Perform a thorough code review covering performance, bugs, code quality, UX/accessibility, and TypeScript
+4. Create a prioritized revision plan with specific, actionable improvements
+
+Please read REVIEW_REQUEST.md for the complete review framework and checklist.
+
+Output your findings in a new file called CODE_REVIEW_RESULTS.md with:
+- Architecture analysis (component sharing map)
+- Categorized issues with file:line references
+- Prioritized revision plan (High/Medium/Low priority)
+- Code examples for recommended fixes
+- Effort estimates for each improvement
+
+Be thorough and specific - I need actionable feedback, not general observations.
